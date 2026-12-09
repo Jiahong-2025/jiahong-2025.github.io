@@ -293,11 +293,11 @@ latest_posts:
 
       <ul class="service-list">
         <li>
-          Guest Editor for <em>Sensors</em>, Special Issue on Smart Wearable Biosensors for Healthcare Monitoring, 2026
+          Guest Editor for <em>Sensors</em>, Special Issue on Next-Generation Wearable Biosensors: Materials, Devices, and Intelligent Systems, 2026
         </li>
         <li>
           Independent Reviewer for the following journals:
-          <em class="journal-list">IEEE Flexible Electronics, Transactions on Biomedical Engineering, Scientific Reports, Sensors and Diagnostics, Materials Today Chemistry, Biosensors and Bioelectronics, Discover Chemistry, npj Flexible Electronics, Health Nanotechnology, Microsystems and Nanoengineering</em>
+          <em class="journal-list">Nature Communications, Discover Applied Sciences, IEEE Flexible Electronics, Transactions on Biomedical Engineering, Scientific Reports, Sensors and Diagnostics, Materials Today Chemistry, Biosensors and Bioelectronics, Discover Chemistry, npj Flexible Electronics, Health Nanotechnology, Microsystems and Nanoengineering, Biomedical Materials &amp; Devices, In Vitro Models</em>
         </li>
       </ul>
     </article>
