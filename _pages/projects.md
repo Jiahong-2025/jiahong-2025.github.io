@@ -86,7 +86,7 @@ nav_order: 3
       <a class="research-paper-link" href="https://doi.org/10.1002/adma.202004919">Kirigami-inspired metamaterials for programmable thermal expansion</a>
     </h3>
     <p>
-      We use kirigami-inspired geometries to program how two-dimensional mechanical metamaterials respond to heat. When two constituent materials expand at different rates, the patterned structure converts that mismatch into motion. By changing the geometry and arrangement of its building blocks, we can make the same material pair expand or contract upon heating along one or both in-plane directions. <a class="research-paper-link" href="https://doi.org/10.1002/adma.202004919">(Advanced Materials, 2021)</a>
+      We use kirigami-inspired geometries to program how two-dimensional mechanical metamaterials respond to heat. When two constituent materials expand at different rates, the patterned structure converts that mismatch into motion. By changing the geometry and arrangement of its building blocks, we can make the same material pair expand or contract upon heating along one or both in-plane directions. <a class="research-paper-link" href="https://doi.org/10.1002/adma.202004919">(Advanced Materials, 2020)</a> <a class="research-paper-link" href="https://doi.org/10.1002/adma.201905405">(Advanced Materials, 2019)</a>
     </p>
   </div>
   <figure class="research-detail-media">
@@ -96,7 +96,7 @@ nav_order: 3
 
 <section class="research-detail research-overview-section">
   <div id="ultra-tough-hydrogels" class="research-detail-copy research-anchor">
-    <h2>Ultra-Tough Hydrogels</h2>
+    <h2>Polymer Chemistry and Physics</h2>
     <h3>
       <a class="research-paper-link" href="https://doi.org/10.1002/adfm.201800739">Moldable hydrogels through dual physical crosslinking</a>
     </h3>

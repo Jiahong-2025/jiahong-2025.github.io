@@ -314,7 +314,7 @@ latest_posts:
             line-height:1.15;
             margin-bottom:18px;
           ">
-            <span class="research-card-title">Ultra-Tough Hydrogels</span>
+            <span class="research-card-title">Polymer Chemistry and Physics</span>
           </h2>
 
           <p style="
