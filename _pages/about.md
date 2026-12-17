@@ -293,7 +293,7 @@ latest_posts:
 
       <ul class="service-list">
         <li>
-          Guest Editor for <em>Sensors</em>, Special Issue on Next-Generation Wearable Biosensors: Materials, Devices, and Intelligent Systems, 2026
+          Guest Editor for <em>Biosensors</em>, Special Issue on <a href="https://www.mdpi.com/journal/biosensors/special_issues/QH63V50W2F">Next-Generation Wearable Biosensors: Materials, Devices, and Intelligent Systems</a>, 2026
         </li>
         <li>
           Independent Reviewer for the following journals:
