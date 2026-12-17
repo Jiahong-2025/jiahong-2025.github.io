@@ -12,7 +12,7 @@ nav_order: 3
     <h2>Implantable Bioelectronics</h2>
     <h3>Strain-Insensitive Tissue-Adhesive Bioelectronics for Autonomous Therapy</h3>
     <p>
-      Stretchable and bioadhesive platforms for multimodal physiological monitoring and therapeutic stimulation. These soft interfaces are designed to maintain intimate contact with dynamic biological tissues while supporting stable sensing and stimulation.
+      We developed ElHyX, a soft implantable platform that pairs a strain-insensitive conductive elastomer with a hydrogel that adheres to wet tissue. The elastomer maintains electrical performance as tissue stretches, while the hydrogel keeps the device in close contact with moving organs. In a proof-of-concept study in diabetic rats, the system combined glucose sensing and cardiac monitoring with on-demand vagus nerve stimulation to regulate blood glucose after feeding. <a class="research-paper-link" href="https://doi.org/10.1038/s41563-026-02624-4">(Nature Materials, 2026)</a>
     </p>
 
     <div class="research-video-shell">
@@ -86,7 +86,7 @@ nav_order: 3
       <a class="research-paper-link" href="https://doi.org/10.1002/adma.202004919">Kirigami-inspired metamaterials for programmable thermal expansion</a>
     </h3>
     <p>
-      We use kirigami-inspired geometries to program how two-dimensional mechanical metamaterials respond to heat. When two constituent materials expand at different rates, the patterned structure converts that mismatch into motion. By changing the geometry and arrangement of its building blocks, we can make the same material pair expand or contract upon heating along one or both in-plane directions.
+      We use kirigami-inspired geometries to program how two-dimensional mechanical metamaterials respond to heat. When two constituent materials expand at different rates, the patterned structure converts that mismatch into motion. By changing the geometry and arrangement of its building blocks, we can make the same material pair expand or contract upon heating along one or both in-plane directions. <a class="research-paper-link" href="https://doi.org/10.1002/adma.202004919">(Advanced Materials, 2021)</a>
     </p>
   </div>
   <figure class="research-detail-media">
