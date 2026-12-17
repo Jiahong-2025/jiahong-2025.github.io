@@ -271,10 +271,65 @@ latest_posts:
             </span>
           </h2>
 
+          <p style="
+            font-size:1rem;
+            color:#666;
+            line-height:1.7;
+            text-align:justify;
+            hyphens:auto;
+          ">
+            Kirigami-inspired structures designed to expand or contract when heated.
+          </p>
+
           <span class="research-card-more">
             Explore this research →
           </span>
 
+        </div>
+      </a>
+
+      <!-- Card 5 -->
+      <a href="/projects/#ultra-tough-hydrogels" class="research-card" style="
+        background:white;
+        border-radius:6px;
+        overflow:hidden;
+        box-shadow:0 4px 18px rgba(0,0,0,0.12);
+        display:flex;
+        flex-direction:column;
+      ">
+        <img src="/assets/img/ultra_tough_hydrogels_scheme1.png" alt="Dual physical crosslinking in moldable hydrogels" style="
+          width:100%;
+          height:260px;
+          object-fit:contain;
+          box-sizing:border-box;
+          padding:10px 14px;
+          background:#fff;
+          display:block;
+        ">
+
+        <div style="padding:30px; flex:1; display:flex; flex-direction:column;">
+          <h2 style="
+            font-size:2.1rem;
+            font-weight:700;
+            line-height:1.15;
+            margin-bottom:18px;
+          ">
+            <span class="research-card-title">Ultra-Tough Hydrogels</span>
+          </h2>
+
+          <p style="
+            font-size:1rem;
+            color:#666;
+            line-height:1.7;
+            text-align:justify;
+            hyphens:auto;
+          ">
+            Moldable hydrogels that combine high strength and toughness through dual physical crosslinking.
+          </p>
+
+          <span class="research-card-more">
+            Explore this research →
+          </span>
         </div>
       </a>
 

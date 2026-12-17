@@ -31,11 +31,17 @@ nav_order: 3
   </figure>
 </section>
 
-<section class="research-detail research-overview-section">
+<section class="research-detail research-overview-section in-vivo-research-section">
   <div id="in-vivo-printing" class="research-detail-copy research-anchor">
     <h2>In vivo Printing</h2>
+    <h3>
+      <a class="research-paper-link" href="https://doi.org/10.1126/science.adt0293">Imaging-guided deep tissue in vivo sound printing</a>
+    </h3>
     <p>
-      Ultrasound-assisted strategies for minimally invasive biofabrication and biomedical interfaces. This direction explores remote patterning and crosslinking methods for creating functional materials within deep biological tissues.
+      Our deep-tissue in vivo sound printing (DISP) platform uses focused ultrasound to turn an injectable bioink into a solid hydrogel at a selected site inside the body. Ultrasound imaging helps locate the target and track the printed pattern as it forms.
+    </p>
+    <p>
+      We demonstrated printing in the mouse bladder and deep within rabbit leg muscle. The platform supports conductive, drug-loaded, cell-laden, and tissue-adhesive hydrogels, opening applications in bioelectronic interfaces, localized drug delivery, and tissue repair. <a class="research-paper-link" href="https://doi.org/10.1126/science.adt0293">(Science, 2025)</a>
     </p>
   </div>
   <figure class="research-detail-media in-vivo-media">
@@ -71,6 +77,36 @@ nav_order: 3
       <img src="/assets/img/wearable_intelligence_sensing_summary.png" width="2332" height="1380" alt="Explosives, nerve agent, and biohazard sensor materials and microscopy images">
     </figure>
   </div>
+</section>
+
+<section class="research-detail research-overview-section">
+  <div id="programmable-metamaterials" class="research-detail-copy research-anchor">
+    <h2>Programmable Metamaterials</h2>
+    <h3>
+      <a class="research-paper-link" href="https://doi.org/10.1002/adma.202004919">Kirigami-inspired metamaterials for programmable thermal expansion</a>
+    </h3>
+    <p>
+      We use kirigami-inspired geometries to program how two-dimensional mechanical metamaterials respond to heat. When two constituent materials expand at different rates, the patterned structure converts that mismatch into motion. By changing the geometry and arrangement of its building blocks, we can make the same material pair expand or contract upon heating along one or both in-plane directions.
+    </p>
+  </div>
+  <figure class="research-detail-media">
+    <img src="/assets/img/programmable_metamaterials_figure1.png" width="1515" height="1731" alt="Figure 1. Kirigami-inspired metamaterial designs, specimens before and after heating, and simulated deformations.">
+  </figure>
+</section>
+
+<section class="research-detail research-overview-section">
+  <div id="ultra-tough-hydrogels" class="research-detail-copy research-anchor">
+    <h2>Ultra-Tough Hydrogels</h2>
+    <h3>
+      <a class="research-paper-link" href="https://doi.org/10.1002/adfm.201800739">Moldable hydrogels through dual physical crosslinking</a>
+    </h3>
+    <p>
+      We developed moldable hydrogels that combine electrostatic interactions between chitosan and poly(acrylic acid) with silver-ion coordination bonds. These reversible interactions allow the gels to be reshaped while providing strength and toughness. The study reported tensile strength up to 24.0 MPa, toughness up to 84.7 MJ/m<sup>3</sup>, and tensile strain exceeding 600%. <a class="research-paper-link" href="https://doi.org/10.1002/adfm.201800739">(Advanced Functional Materials, 2018)</a>
+    </p>
+  </div>
+  <figure class="research-detail-media">
+    <img src="/assets/img/ultra_tough_hydrogels_scheme1.png" width="1134" height="840" alt="Scheme 1. Preparation of polyelectrolyte complex and dual physically crosslinked hydrogels.">
+  </figure>
 </section>
 
 <style>
@@ -114,6 +150,14 @@ nav_order: 3
     grid-template-columns: minmax(0, 760px) minmax(220px, 340px);
     gap: 38px;
     align-items: start;
+  }
+
+  .in-vivo-research-section {
+    align-items: start;
+  }
+
+  .in-vivo-research-section .research-detail-copy p + p {
+    margin-top: 0.75rem;
   }
 
   .research-detail-copy h2,
